@@ -11,5 +11,5 @@ Welcome to the unifloc_vba wiki!
 * **UniflocVBA_7.xlam** - основной файл надстройки UniflocVBA_7.xlam
 * **alglib.xlam** - файл надстройки с функциями alglib. Необходима для проведения расчетов
 * **description_generator.py** - вспомогательный скрипт для генерации описаний функций и python API
-* **unifloc_examples.pdf**
-* **unifloc_manual.pdf**
+* **unifloc_examples.pdf** - документация
+* **unifloc_manual.pdf** - документация
