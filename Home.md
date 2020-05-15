@@ -1,5 +1,7 @@
 Welcome to the unifloc_vba wiki!
 
+[[Перспективные задачи]]
+
 Описание файлов в репозитории Unifloc VBA
 * **/apps** -  приложения excel с использованием Unifloc VBA
 * **/description_generated**- служебные файлы генерируемые скриптом description_generator.py для формирования описаний функций и python API
